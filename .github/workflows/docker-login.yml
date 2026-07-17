@@ -15,7 +15,7 @@ jobs:
           password: ${{ secrets.DOCKER_PASSWORD}}
 
       - name: Build Docker Image
-        run: docker build -t amar.singam@gmail.com/my-app:latest .
+        run: docker build -t amarnadhreddysingam/my-app:latest .
 
       - name: Push Docker Image
-        run: docker push amar.singam@gmail.com/my-app:latest
+        run: docker push amarnadhreddysingam/my-app:latest
